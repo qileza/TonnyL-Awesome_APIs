@@ -308,6 +308,7 @@ English | [中文](README-zh.md)
 
 ### Places
 + [Yelp](https://www.yelp.com/developers/documentation/v2/overview) - Access to Yelp's API.
++ [ZipCodeAndCounty.com](https://zipcodeandcounty.com) - Free US ZIP code API with county (FIPS), timezone, area codes, Census ACS demographics, home prices, rent, property tax, broadband, cost of living. Includes a Model Context Protocol server for AI agents (Claude Desktop, Cursor, Zed, Windsurf).
 + [Zomato](https://developers.zomato.com/api) - Zomato APIs give you access to the freshest and most exhaustive information for over 1.5 million restaurants across 10,000 cities globally.
 
 ### Social
